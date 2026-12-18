@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "FeedGlide for Facebook",
+  "version": "1.6.0",
+  "description": "Read your feed, move through Reels after 5–30 seconds, pause for reactions and draft comments.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": { "service_worker": "session.js" },
+  "action": {
+    "default_title": "Show FeedGlide on your Facebook feed",
+    "default_popup": "start.html",
+    "default_icon": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png" }
+  },
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" }
+}
